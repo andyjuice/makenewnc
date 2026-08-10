@@ -316,6 +316,24 @@ export function getCampusCarouselCards(slug: string): CarouselCard[] {
   }));
 }
 
+export type Event = {
+  slug: string;
+  title: string;
+  /** Campus key — matches slug used in campus color overrides (duke | unc | nc-state). */
+  school: string;
+  /** Root-relative path to the flyer image in public/. */
+  image: string;
+  imageAlt: string;
+};
+
+export function getEvents(): Event[] {
+  return readYaml<Event[]>(path.join(root, 'data', 'events.yaml'));
+}
+
+export function getEvent(slug: string): Event | undefined {
+  return getEvents().find((e) => e.slug === slug);
+}
+
 /** Normalize internal site paths (root-relative). */
 export function siteLink(href: string): string {
   if (!href || href.startsWith('http') || href.startsWith('#')) return href;

@@ -1,0 +1,19 @@
+# Welcome Night events — one entry per page.
+# Drop the matching image into public/images/events/ before deploying.
+- slug: 2026-duke-welcome-night
+  title: "Duke Welcome Night 2026"
+  school: duke
+  image: /images/events/2026-duke-welcome-night.PNG
+  imageAlt: "2026 Duke Welcome Night event flyer"
+
+- slug: 2026-unc-welcome-night
+  title: "UNC Welcome Night 2026"
+  school: unc
+  image: /images/events/2026-unc-welcome-night.PNG
+  imageAlt: "2026 UNC Welcome Night event flyer"
+
+- slug: 2026-nc-state-welcome-night
+  title: "NC State Welcome Night 2026"
+  school: nc-state
+  image: /images/events/2026-nc-state-welcome-night.PNG
+  imageAlt: "2026 NC State Welcome Night event flyer"
