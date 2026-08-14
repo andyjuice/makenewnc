@@ -1,5 +1,9 @@
 # Welcome Night events — one entry per page.
 # Drop the matching image into public/images/events/ before deploying.
+# Match a poster to a school from the flyer text, not the filename it arrived with:
+#   "unc.makenew" / Stone Center Hitchcock Room → UNC
+#   "ncsu.makenew" / Talley Student Union → NC State
+#   "Duke Students Only" / 721 Broad St → Duke
 - slug: 2026-duke-welcome-night
   title: "Duke Welcome Night 2026"
   school: duke

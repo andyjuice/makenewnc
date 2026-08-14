@@ -125,7 +125,7 @@ asserted without pointing anywhere someone could actually verify it.
 
 ## Amendment (2026-08-02, later same day): FART section flyer image
 
-Added a promo flyer graphic (black background, "Faith Art Religion Tech,"
+Added a promo flyer graphic (black background, "Faith Art Reason Tech,"
 a photo from a [make]new Friday, and an `@nc.makenew` Instagram
 call-to-action) as the first thing rendered under the "Come FART with us"
 heading, above the two intro paragraphs.

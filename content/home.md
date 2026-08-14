@@ -33,7 +33,7 @@ differentiator:
   # heading, before the intro paragraphs.
   image: /images/FART.jpg
   imageAlt: >
-    "Makenew Presents: Faith Art Religion Tech" flyer graphic, with a photo
+    "Makenew Presents: Faith Art Reason Tech" flyer graphic, with a photo
     from a [make]new Friday and "Check us out" pointing to @nc.makenew on
     Instagram.
   # Context copy shown once, above the four cards. Rendered as separate
