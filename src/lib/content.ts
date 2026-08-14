@@ -323,9 +323,15 @@ export type Event = {
   school: string;
   /** Root-relative path to the flyer image in public/. */
   image: string;
+  /** Screen-reader description of the flyer (school, date/time, venue, incentive). */
   imageAlt: string;
 };
 
+/**
+ * Welcome Night flyer pages. Intent: one static URL per campus graphic.
+ * Campus is assigned from poster copy (see docs/events.md), not from export filenames.
+ * Empty YAML → no /events/[slug] routes. Missing image files are not validated here.
+ */
 export function getEvents(): Event[] {
   return readYaml<Event[]>(path.join(root, 'data', 'events.yaml'));
 }

@@ -9,6 +9,7 @@ Astro site for [make]new church. **Instagram Gateway** is the production design 
 - `decisions/2026-06-13-production-design-lock.md` — locked UX decisions
 - `specs/prototype-c-evolution.md` — home, carousel, locations behavior
 - `docs/carousel.md` — home carousel images & links
+- `docs/events.md` — Welcome Night flyer pages (`/events/{slug}`)
 - `docs/deploy.md` — Cloudflare Pages
 
 ## Editing content
@@ -21,6 +22,7 @@ Astro site for [make]new church. **Instagram Gateway** is the production design 
 | Campus galleries | `src/data/campus-carousels.yaml` + `public/images/locations/{slug}/` |
 | Hero characteristics + pillars + FART | `content/home.md` (see `specs/about-page-fart-rework.md`) |
 | Home carousel (images + links) | `src/data/carousel.yaml` + `public/images/carousel/` |
+| Welcome Night flyers | `src/data/events.yaml` + `public/images/events/` (map campus from poster text; see `docs/events.md`) |
 | Story, beliefs, CTPT | `content/*.md` |
 | Favicon / tab icon | `public/images/makenew-icon.png` + `scripts/generate-favicons.py` (see `docs/favicon.md`) |
 | SEO meta descriptions | `seoDescription` in `content/*.md` frontmatter (see `docs/cloudflare-seo-checklist.md`) |
