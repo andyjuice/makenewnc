@@ -1,8 +1,10 @@
 ---
 /**
- * Event landing page — renders the event flyer graphic for each welcome night.
- * Route: /events/[slug]  (e.g. /events/2026-duke-welcome-night)
- * /events itself has no index page; it redirects to /locations via astro.config.mjs.
+ * Welcome Night flyer page.
+ * Responsible for: one static HTML page per YAML event, showing only the campus flyer.
+ * Fits in: shareable /events/{slug} URLs; weekly gatherings stay on /locations/{slug}.
+ * Depends on: getEvents() / Event in src/lib/content.ts, public/images/events/, Site layout.
+ * Dependents: shared Welcome Night links. /events/ (no slug) redirects to /locations.
  */
 import Site from '../../layouts/Site.astro';
 import { getEvents } from '../../lib/content';

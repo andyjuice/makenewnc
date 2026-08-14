@@ -1,19 +1,25 @@
 # Welcome Night events — one entry per page.
-# Drop the matching image into public/images/events/ before deploying.
+# Drop the matching flyer into public/images/events/ before deploying.
+#
+# Campus assignment is by SCHOOL TEXT ON THE POSTER, not by source filename.
+# When replacing graphics, read the flyer and map:
+#   "DUKE STUDENTS ONLY!" / 721 Broad St     → duke
+#   "unc.make[new]" / Stone Center            → unc
+#   "ncsu.make[new]" / Talley Student Union   → nc-state
 - slug: 2026-duke-welcome-night
   title: "Duke Welcome Night 2026"
   school: duke
   image: /images/events/2026-duke-welcome-night.PNG
-  imageAlt: "2026 Duke Welcome Night event flyer"
+  imageAlt: "in/out Welcome Night flyer for Duke students — August 22, 2026 at 5pm, 721 Broad Street, free taco truck after"
 
 - slug: 2026-unc-welcome-night
   title: "UNC Welcome Night 2026"
   school: unc
   image: /images/events/2026-unc-welcome-night.PNG
-  imageAlt: "2026 UNC Welcome Night event flyer"
+  imageAlt: "in/out Welcome Night flyer for UNC students — August 20, 2026 at 6:30pm, Stone Center Hitchcock Room, free Chick-fil-A and dessert"
 
 - slug: 2026-nc-state-welcome-night
   title: "NC State Welcome Night 2026"
   school: nc-state
   image: /images/events/2026-nc-state-welcome-night.PNG
-  imageAlt: "2026 NC State Welcome Night event flyer"
+  imageAlt: "in/out Welcome Night flyer for NC State students — August 21, 2026 at 6:30pm, Talley Student Union Room 3222, free pizza and boba after"
