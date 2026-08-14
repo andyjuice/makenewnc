@@ -155,9 +155,10 @@ before this change); making the field optional means an editor can drop
 the flyer later (or swap it out entirely) by just deleting two lines from
 YAML, with no `.astro`/`.ts` change needed either way.
 
-**Asset:** `public/images/FART.jpg` — the original church-provided flyer
-graphic (1080×1350), added directly to `main` rather than generated. It's a
-single static promo graphic, not a carousel, so it doesn't use the
+**Asset:** `public/images/FART.jpg` — church-provided flyer graphic,
+replaced in place when a newer version is supplied (keep this filename;
+`content/home.md` `differentiator.image` points here). It's a single
+static promo graphic, not a carousel, so it doesn't use the
 `carousel.yaml`/`getCarouselCards()` machinery built for
 `CardHandCarousel`; that machinery exists specifically for the home page's
 multi-card deck, which this single image isn't part of.
